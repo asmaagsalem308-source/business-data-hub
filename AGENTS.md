@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Contact configuration
+- Keep landing contact channels in `src/lib/brand.ts`; all contact sections share them to prevent inconsistent destinations.

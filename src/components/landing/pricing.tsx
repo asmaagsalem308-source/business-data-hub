@@ -1,4 +1,4 @@
-import { Check, MessageCircle } from "lucide-react";
+import { Check, Send } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { brand, packages } from "@/lib/brand";
@@ -63,8 +63,8 @@ export function Pricing() {
               className="mt-6 gap-2 rounded-full"
               variant={pkg.featured ? "default" : "outline"}
             >
-              <a href={brand.whatsappHref} target="_blank" rel="noreferrer">
-                <MessageCircle />
+              <a href={brand.telegramHref} target="_blank" rel="noreferrer">
+                <Send />
                 اطلب الباقة
               </a>
             </Button>

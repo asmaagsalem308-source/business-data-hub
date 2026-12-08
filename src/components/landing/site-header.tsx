@@ -1,4 +1,4 @@
-import { Phone } from "lucide-react";
+import { Send } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { brand } from "@/lib/brand";
@@ -41,10 +41,10 @@ export function SiteHeader() {
         </nav>
 
         <Button asChild className="gap-2 rounded-full px-4 sm:px-5">
-          <a href={brand.phoneHref}>
-            <Phone />
+          <a href={brand.telegramHref} target="_blank" rel="noreferrer">
+            <Send />
             <span dir="ltr" className="font-medium tabular-nums">
-              {brand.phoneDisplay}
+              {brand.telegramDisplay}
             </span>
           </a>
         </Button>

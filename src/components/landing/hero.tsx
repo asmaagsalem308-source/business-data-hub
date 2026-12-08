@@ -1,4 +1,4 @@
-import { MessageCircle, Phone, ShieldCheck, Sparkles } from "lucide-react";
+import { Mail, Send, ShieldCheck, Sparkles } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { brand, sectors } from "@/lib/brand";
@@ -31,16 +31,16 @@ export function Hero() {
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <Button asChild size="lg" className="gap-2 rounded-full px-6">
-              <a href={brand.whatsappHref} target="_blank" rel="noreferrer">
-                <MessageCircle />
-                اطلب داتا على واتساب
+              <a href={brand.telegramHref} target="_blank" rel="noreferrer">
+                <Send />
+                اطلب داتا على تلجرام
               </a>
             </Button>
             <Button asChild size="lg" variant="outline" className="gap-2 rounded-full px-6">
-              <a href={brand.phoneHref}>
-                <Phone />
+              <a href={`mailto:${brand.email}`}>
+                <Mail />
                 <span dir="ltr" className="tabular-nums">
-                  {brand.phoneDisplay}
+                  {brand.email}
                 </span>
               </a>
             </Button>

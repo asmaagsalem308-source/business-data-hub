@@ -8,11 +8,11 @@ function expectVisible(text: string) {
 }
 
 describe("Landing page", () => {
-  it("shows the contact number and the data fields a record contains", () => {
+  it("shows the Telegram contact, demo email and the data fields a record contains", () => {
     render(<Index />);
 
-    // The contact number the owner gave must be visible in the page.
-    expectVisible("0100 123 4567");
+    expectVisible("@DataPro_Leads");
+    expectVisible("sales@datapro-eg.com");
 
     ["اسم الشركة", "العنوان", "رقم الهاتف", "البريد الإلكتروني", "روابط السوشيال"].forEach(
       expectVisible,

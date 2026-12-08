@@ -1,4 +1,4 @@
-import { Mail, Phone } from "lucide-react";
+import { Mail, Send } from "lucide-react";
 
 import { brand } from "@/lib/brand";
 
@@ -13,12 +13,14 @@ export function Footer() {
 
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
           <a
-            href={brand.phoneHref}
+            href={brand.telegramHref}
+            target="_blank"
+            rel="noreferrer"
             className="flex items-center gap-1.5 text-muted-foreground transition-colors hover:text-foreground"
           >
-            <Phone className="size-3.5" />
+            <Send className="size-3.5" />
             <span dir="ltr" className="tabular-nums">
-              {brand.phoneDisplay}
+              {brand.telegramDisplay}
             </span>
           </a>
           <a

@@ -18,7 +18,7 @@ const questions = [
   },
   {
     q: "الملف هييجي إزاي؟",
-    a: "ملف Excel أو CSV، عمود لكل بيان: الاسم، العنوان، التليفون، الإيميل، الموقع، وروابط السوشيال. يوصلك على واتساب أو بالإيميل.",
+    a: "ملف Excel أو CSV، عمود لكل بيان: الاسم، العنوان، التليفون، الإيميل، الموقع، وروابط السوشيال. يوصلك على تلجرام أو بالإيميل.",
   },
   {
     q: "بيستنى كام يوم؟",
@@ -43,7 +43,7 @@ export function Faq() {
           <p className="mt-3 text-base leading-8 text-muted-foreground">
             ولو سؤالك مش هنا، كلّمنا على{" "}
             <span dir="ltr" className="font-medium tabular-nums text-foreground">
-              {brand.phoneDisplay}
+              {brand.telegramDisplay}
             </span>{" "}
             وهنرد عليك في نفس الوقت.
           </p>

@@ -1,4 +1,4 @@
-import { Clock, MessageCircle, Phone } from "lucide-react";
+import { Clock, Mail, Send } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { brand } from "@/lib/brand";
@@ -16,9 +16,9 @@ export function Contact() {
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Button asChild size="lg" className="gap-2 rounded-full bg-signal px-7 text-signal-foreground hover:bg-signal/90">
-            <a href={brand.whatsappHref} target="_blank" rel="noreferrer">
-              <MessageCircle />
-              كلّمنا على واتساب
+            <a href={brand.telegramHref} target="_blank" rel="noreferrer">
+              <Send />
+              كلّمنا على تلجرام
             </a>
           </Button>
           <Button
@@ -27,10 +27,10 @@ export function Contact() {
             variant="outline"
             className="gap-2 rounded-full border-current/25 bg-transparent px-7 hover:bg-current/10"
           >
-            <a href={brand.phoneHref}>
-              <Phone />
+            <a href={`mailto:${brand.email}`}>
+              <Mail />
               <span dir="ltr" className="tabular-nums">
-                {brand.phoneDisplay}
+                {brand.email}
               </span>
             </a>
           </Button>

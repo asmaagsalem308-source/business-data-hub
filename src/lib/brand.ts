@@ -1,13 +1,12 @@
 // Single place for everything the owner may want to change later:
-// brand name, contact numbers, packages and sectors.
+// brand name, contact channels, packages and sectors.
 export const brand = {
   name: "داتا برو",
   tagline: "داتا شركات كاملة… بالطلب",
-  // TODO: replace with the real contact number before publishing.
-  phoneDisplay: "0100 123 4567",
-  phoneHref: "tel:+201001234567",
-  whatsappHref: "https://wa.me/201001234567",
-  email: "hello@datahub.eg",
+  // Demo details only: confirm ownership before accepting enquiries.
+  telegramDisplay: "@DataPro_Leads",
+  telegramHref: "https://t.me/DataPro_Leads",
+  email: "sales@datapro-eg.com",
   hours: "كل يوم من 10 الصبح لـ 10 بالليل",
 } as const;
 
